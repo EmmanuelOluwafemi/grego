@@ -10,7 +10,7 @@ interface ErrorProps {
   reset: () => void;
 }
 
-export default function Error({ error, reset }: ErrorProps): ReactElement {
+export default function AppError({ error, reset }: ErrorProps): ReactElement {
   useEffect(() => {
     // Log error to error reporting service
     console.error("Application error:", error);

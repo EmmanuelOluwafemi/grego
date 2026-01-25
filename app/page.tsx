@@ -17,12 +17,7 @@ export default function Page(): ReactElement {
         </div>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link href="/login">
-            <Button size="lg">Get Started</Button>
-          </Link>
-          <Link href="/login">
-            <Button variant="outline" size="lg">Sign In</Button>
-          </Link>
+            <Button render={<Link href="/login" />} nativeButton={false} size="lg">Get Started</Button>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6 mt-12">
