@@ -4,6 +4,7 @@ import "./globals.css";
 import { ConvexClientProvider } from "@/providers/convex-client-provider";
 import { ThemeProvider } from "@/providers/theme-provider";
 import { ReduxProvider } from "@/redux/provider";
+import { profileQuery } from "@/query/config";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -42,11 +43,15 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const rawProfile = await profileQuery();
+
+  const profile = rawProfile._valueJSON;
+
   return (
     <html lang="en" className={inter.variable}>
       <body
@@ -59,7 +64,7 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-            <ReduxProvider>{children}</ReduxProvider>
+            <ReduxProvider preloadedState={{ profile: { currentUser: profile } }}>{children}</ReduxProvider>
           </ThemeProvider>
         </ConvexClientProvider>
       </body>
