@@ -19,7 +19,7 @@ export function useLogin(): UseLoginReturn {
       // signIn.social will redirect to GitHub OAuth, then back to callbackURL
       await authClient.signIn.social({
         provider: "github",
-        callbackURL: "/",
+        callbackURL: "/dashboard",
       });
     } catch (err) {
       // Handle specific error types
