@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactElement } from "react";
 import { Button } from "@/components/ui/button";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { GithubIcon } from "@hugeicons/core-free-icons";
@@ -22,7 +23,7 @@ export function SocialProviderButton({
   isLoading = false,
   disabled = false,
   className = "",
-}: SocialProviderButtonProps) {
+}: SocialProviderButtonProps): ReactElement {
   return (
     <Button
       type="button"

@@ -1,23 +1,12 @@
 import Image from "next/image";
 import React, { PropsWithChildren } from "react";
+import type { ReactElement } from "react";
 
-interface AuthLayoutProps extends PropsWithChildren {
-  leftContent?: React.ReactNode;
-  leftClassName?: string;
-  rightClassName?: string;
-}
-
-function AuthLayout({ children }: AuthLayoutProps) {
+function AuthLayout({ children }: PropsWithChildren): ReactElement {
   return (
     <div className="w-full h-screen flex flex-col lg:flex-row">
       <div
-        className="w-full h-[50dvh] md:h-screen relative flex flex-col justify-between p-6 py-16 md:p-16"
-        style={{
-          backgroundImage: "url(/asset/pattern/background-pattern.png)",
-          backgroundRepeat: "repeat",
-          backgroundSize: "auto",
-          objectFit: "contain",
-        }}
+        className="w-full h-[50dvh] md:h-screen relative flex flex-col justify-between p-6 py-16 md:p-16 bg-[url('/asset/pattern/background-pattern.png')] bg-repeat bg-auto"
         aria-label="Auth Background"
       >
         <Image

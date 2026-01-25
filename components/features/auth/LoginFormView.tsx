@@ -1,4 +1,5 @@
 import React from "react";
+import type { ReactElement } from "react";
 import { LoginHeader } from "./LoginHeader";
 import { SocialProviderButton } from "./SocialProviderButton";
 import { GithubIcon } from "@hugeicons/core-free-icons";
@@ -13,7 +14,7 @@ export function LoginFormView({
   isLoading,
   error,
   onGithubLogin,
-}: LoginFormViewProps) {
+}: LoginFormViewProps): ReactElement {
   return (
     <div className="w-full px-6">
       <LoginHeader />
