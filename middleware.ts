@@ -6,11 +6,7 @@ import { isBypassRoutes, isProtectedRoutes, isPublicRoutes } from './lib/permiss
 // Helper function to check if a path matches any route pattern
 function matchesRoute(pathname: string, patterns: string[]): boolean {
     return patterns.some(pattern => {
-        // Convert pattern to regex (simple pattern matching)
-        const regexPattern = pattern
-            .replace(/\*/g, '.*')
-            .replace(/\(\.\*\)/g, '.*');
-        const regex = new RegExp(`^${regexPattern}$`);
+        const regex = new RegExp(`^${pattern}$`);
         return regex.test(pathname);
     });
 }
