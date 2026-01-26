@@ -8,7 +8,7 @@ import {
   SidebarGroup,
   SidebarMenuItem,
   SidebarMenuButton,
-} from "./sidebar";
+} from "@/components/ui/sidebar";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { HomeIcon, SourceCodeSquareIcon } from "@hugeicons/core-free-icons";
 
