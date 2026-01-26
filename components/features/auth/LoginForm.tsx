@@ -2,7 +2,7 @@
 
 import React from "react";
 import type { ReactElement } from "react";
-import { useLogin } from "@/lib/hooks/useLogin";
+import { useLogin } from "@/lib/hooks/auth";
 import { LoginFormView } from "./LoginFormView";
 
 export function LoginForm(): ReactElement {

@@ -1,4 +1,4 @@
-import { AppSidebar } from "@/components/ui/app-sidebar";
+import { AppSidebar } from "@/components/features/dashboard";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import React, { PropsWithChildren } from "react";
 
