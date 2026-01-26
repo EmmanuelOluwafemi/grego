@@ -4,18 +4,18 @@ import React, { PropsWithChildren } from "react";
 
 const DashboardLayout = ({ children }: PropsWithChildren) => {
   return (
-    <div className="w-full h-screen">
-      <SidebarProvider>
-        <AppSidebar />
-        <main>
-          <div className="flex items-center justify-between h-14 px-4 bg-card border-b">
-            <SidebarTrigger />
-          </div>
+    <SidebarProvider>
+      <AppSidebar />
+      <main>
+        <div className="flex items-center justify-between h-14 px-4 bg-card border-b">
+          <SidebarTrigger />
+        </div>
 
-          <div className="h-[calc(100dvh-3.9rem)] overflow-y-auto">{children}</div>
-        </main>
-      </SidebarProvider>
-    </div>
+        <div className="h-[calc(100dvh-3.5rem)] overflow-y-auto">
+          {children}
+        </div>
+      </main>
+    </SidebarProvider>
   );
 };
 
