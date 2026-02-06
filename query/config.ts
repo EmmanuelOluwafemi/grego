@@ -6,7 +6,7 @@ export const profileQuery = async () => {
     const token = await getToken();
     // Skip Convex auth query when no session — getCurrentUser throws Unauthenticated otherwise
     if (!token) {
-        return { _valueJSON: null };
+        return null;
     }
     return await preloadQuery(
         api.auth.getCurrentUser,
