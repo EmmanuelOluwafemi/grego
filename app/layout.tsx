@@ -50,7 +50,7 @@ export default async function RootLayout({
 }>) {
   const rawProfile = await profileQuery();
 
-  const profile = rawProfile._valueJSON;
+  const profile = rawProfile ? rawProfile._valueJSON : null;
 
   return (
     <html lang="en" className={inter.variable}>
